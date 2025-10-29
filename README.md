@@ -24,27 +24,38 @@ To study the problem statement, SRS document and draw all the UML diagrams of a 
 
 ## UML Diagrams:
 ### USE CASE DIAGRAM:
-<img width="949" height="781" alt="Screenshot 2025-10-07 151354" src="https://github.com/user-attachments/assets/1f6d859e-961a-47e8-af59-183c0f2aae08" />
+
+![UseCaseDiagram1](https://github.com/user-attachments/assets/e472ac9d-740d-4d5b-891c-88ca7cd8ca39)
 
 <br>
+
 ### CLASS DIAGRAM:
-<img width="1039" height="762" alt="Screenshot 2025-10-07 151340" src="https://github.com/user-attachments/assets/896cef3d-0912-4fa8-9f52-e7c81d604f36" />
+
+![ClassDiagram1](https://github.com/user-attachments/assets/ae207a34-7221-489a-976d-8c4c255faf33)
 
 <br>
+
 ### SEQUENCE DIAGRAM:
-<img width="1002" height="876" alt="Screenshot 2025-10-07 151327" src="https://github.com/user-attachments/assets/d26567cc-f8c5-497b-bd0d-8e851a67e059" />
+
+![SequenceDiagram1](https://github.com/user-attachments/assets/329c84fe-0df3-4fe8-8716-2612d9457710)
 
 <br>
+
 ### COMMUNICATION DIAGRAM:
-<img width="1067" height="510" alt="Screenshot 2025-10-07 151318" src="https://github.com/user-attachments/assets/222fb63a-196b-43b6-b532-4b7ea32eec28" />
+
+![CommunicationDiagram1](https://github.com/user-attachments/assets/79869ab4-308c-4e3b-affc-b999b276beb6)
 
 <br>
+
 ### ACTIVITY DIAGRAM:
-<img width="986" height="874" alt="Screenshot 2025-10-07 151312" src="https://github.com/user-attachments/assets/ff0a4a15-de28-4124-8ae0-752f71abed22" />
+
+![ActivityDiagram1](https://github.com/user-attachments/assets/13b804a5-3bdb-4d77-b625-9fa71849e039)
 
 <br>
+
 ### PACKAGE DIAGRAM:
-<img width="870" height="586" alt="image" src="https://github.com/user-attachments/assets/390ecda2-5b45-4560-96f1-d16dee0d7d4d" />
+
+![PackageDiagram1](https://github.com/user-attachments/assets/731b47c8-9b46-41e2-9e5f-81b8ce8ad2ea)
 
 <br>
 
